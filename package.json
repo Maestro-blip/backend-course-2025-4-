@@ -1,16 +1,17 @@
 {
-  "name": "backend-course-2025-4-var3",
+  "name": "backend-course-2025-4",
   "version": "1.0.0",
-  "description": "Лабораторна робота №4, Варіант 3",
-  "main": "main.js",
+  "description": "lab 4",
+  "main": "index.js",
   "scripts": {
-    "start": "nodemon main.js --input weather.json"
+   "start": "nodemon main.js -- --input house-price.json --host localhost -p 8000"
+
   },
+  "author": "V.Kuchak",
+  "license": "ISC",
   "dependencies": {
-    "commander": "^12.1.0",
-    "fast-xml-parser": "^4.4.0"
-  },
-  "devDependencies": {
-    "nodemon": "^3.1.4"
+    "commander": "^14.0.1",
+    "nodemon": "^3.1.10"
   }
+
 }
